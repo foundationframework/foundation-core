@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-core",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation v2 — foundation-core (D0 package skeleton)",
   "license": "Apache-2.0",
   "type": "module",
@@ -108,7 +108,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@ottili/foundation-contracts": "3.0.0-alpha.1"
+    "@ottili/foundation-contracts": "3.0.0-alpha.2"
   },
   "devDependencies": {
     "typescript": "5.7.2",
